@@ -1,0 +1,17 @@
+.container{
+  border: 2px dotted #b18b2a4f;
+  margin: 40px;
+  padding: 40px;
+  width: 200px;
+  height: 225px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.container:hover{
+  background-color: #eeeeee;
+}
+
+img{
+  width: 100%;
+}
